@@ -1,1 +1,1 @@
-dicasdokodi.web https://raw.githubusercontent.com/zoreu/dicaskodi_site/refs/heads/main/koditutoriais.zip
+dicaskodi.web https://raw.githubusercontent.com/zoreu/dicaskodi_site/refs/heads/main/koditutoriais.zip
